@@ -1,12 +1,5 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="Banner" width="100%">
-</p>
-
-<h1 align="center">Agastya Tristan</h1>
-
-<p align="center">
-  Student at Institut Teknologi Bandung. I build websites for campus teams and events,<br>
-  and when I'm not writing code I'm usually holding a camera.
+  <img src="assets/header.jpg" alt="Agastya Tristan. Web developer and photographer at Institut Teknologi Bandung." width="100%">
 </p>
 
 <p align="center">
@@ -26,7 +19,7 @@ I'm also part of Google Developer Groups on Campus ITB on the web track, and the
 ## Tools I use
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs,vite,nodejs,express,html,css,java,py,git,figma,vercel&perline=8" alt="TypeScript, JavaScript, React, Next.js, Tailwind, Three.js, Vite, Node.js, Express, HTML, CSS, Java, Python, Git, Figma, Vercel">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,threejs,vite,nodejs,express,html,css,java,py,git,figma,vercel&perline=8&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Tailwind, Three.js, Vite, Node.js, Express, HTML, CSS, Java, Python, Git, Figma, Vercel">
 </p>
 
 ## Behind the camera
@@ -35,7 +28,6 @@ I picked up photography before I picked up code. In high school I started the ph
 
 ## On GitHub
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AgastyaTristan&show_icons=true&hide_rank=true&hide=stars&hide_border=true&bg_color=00000000&title_color=E0729B&icon_color=7C8BC9&text_color=8B949E&custom_title=Activity" alt="GitHub stats">
-  <img height="165" src="https://streak-stats.demolab.com?user=AgastyaTristan&hide_border=true&background=00000000&ring=E0729B&fire=E0729B&currStreakNum=8B949E&sideNums=8B949E&currStreakLabel=E0729B&sideLabels=8B949E&dates=8B949E&stroke=8B949E33" alt="Contribution streak">
+<p align="center">
+  <img src="assets/stats.svg" alt="GitHub activity over the past 12 months" width="100%">
 </p>

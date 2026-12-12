@@ -23,28 +23,6 @@ I'm based in Bandung and have been studying at ITB since 2025. Most of what I sh
 
 I'm also part of Google Developer Groups on Campus ITB on the web track, and the internal division of KSEP ITB.
 
-## Selected work
-
-**[Cerberus Racing Team ITB](https://github.com/Cerberus-Racing-Team/Cerberus-ITB-Website)** &nbsp;·&nbsp; <sub>[live site](https://cerberus-itb-website.vercel.app)</sub><br>
-Website for ITB's Formula SAE team, rebuilt from a Figma design. I wrote most of it: the pages, event galleries, contact form, SEO, accessibility fixes and the Vercel deploy setup.<br>
-<sub>Next.js · TypeScript · Three.js · Tailwind · Resend</sub>
-
-**[TEDxITB 9.0](https://github.com/tedxitb-9-0/tedxitb-9-0-app)** &nbsp;·&nbsp; <sub>[live site](https://tedxitb-9-0-app.vercel.app)</sub><br>
-Front-end developer on the event app, which handles tickets, merch and attendance. I built the About page.<br>
-<sub>Next.js · TypeScript</sub>
-
-**[Nangor Blast](https://github.com/nathanaellouis/TUBES-OOP-K1-Q)**<br>
-A Bomberman-style game for IF2010 Object-Oriented Programming, made by a team of four. I wrote the enemies and the boss fight, and the milestone docs.<br>
-<sub>Java</sub>
-
-**[DSC Logika UI 2026](https://github.com/adyuta447/dsc-logika-ui-2026)**<br>
-A Kaggle data science competition scored on KS. I ran the experiment loop across 87 model versions and packaged the final notebook so the committee could reproduce our submission.<br>
-<sub>Python · LightGBM · CatBoost · XGBoost</sub>
-
-**[Kotak Nusantara](https://github.com/vescentongit/Kotak-Nusantara)**<br>
-A visual novel about Indonesian regional culture, made for a civics course. I added regions 3 and 4 with their art and sound.<br>
-<sub>Ren'Py</sub>
-
 ## Tools I use
 
 <p>
